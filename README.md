@@ -30,12 +30,22 @@ y no de cero. Cada uno se puede probar en un minuto con su demo, sin cuentas ni 
 |---|---|---|
 | [plano-chatbot-ia-whatsapp](https://github.com/markbackend/plano-chatbot-ia-whatsapp) | Atención por WhatsApp con IA: responde con la información del negocio, sin inventar precios, y pasa a una persona cuando hace falta | Python, FastAPI, Claude / OpenAI |
 | [plano-bandeja-meta-fb-ig-whatsapp](https://github.com/markbackend/plano-bandeja-meta-fb-ig-whatsapp) | Mensajes de Facebook, Instagram y WhatsApp en una sola bandeja, con respuestas automáticas | Python, FastAPI, Graph API de Meta |
+| [plano-turnos-whatsapp](https://github.com/markbackend/plano-turnos-whatsapp) | Turnos por WhatsApp para peluquerías, consultorios o talleres: sacar, cambiar y cancelar, con recordatorios y panel de agenda | Python, FastAPI, WhatsApp Cloud API |
+| [plano-ventas-catalogo-whatsapp](https://github.com/markbackend/plano-ventas-catalogo-whatsapp) | Venta por WhatsApp con catálogo, carrito y link de pago; el stock se edita en una planilla y se descuenta al confirmarse el pago | Python, FastAPI, WhatsApp Cloud API, Mercado Pago |
+| [plano-whatsapp-audios-imagenes](https://github.com/markbackend/plano-whatsapp-audios-imagenes) | Atención por WhatsApp que entiende notas de voz y lee comprobantes o facturas en foto o PDF, con pase a una persona | Node.js, TypeScript, Express, Claude / OpenAI |
+| [plano-leads-formulario-ia-crm](https://github.com/markbackend/plano-leads-formulario-ia-crm) | Leads de formularios y Meta Ads: primer mensaje por WhatsApp, calificación con IA, aviso al vendedor y carga en el CRM | Python, FastAPI, WhatsApp Cloud API, HubSpot / Pipedrive |
+| [plano-chatbot-documentos-ia](https://github.com/markbackend/plano-chatbot-documentos-ia) | Chatbot que responde con los PDF, Word y la web del negocio, citando la fuente, en la web o por WhatsApp | Python, FastAPI, Claude / OpenAI |
+| [plano-informes-automaticos-ia](https://github.com/markbackend/plano-informes-automaticos-ia) | Informe semanal o mensual desde Excel, Sheets o SQL, en PDF y Word con gráficos y resumen de IA, enviado por email | Python, matplotlib, reportlab, Claude / OpenAI |
 | [plano-mercadopago-pagos](https://github.com/markbackend/plano-mercadopago-pagos) | Link de pago y confirmación automática de cobros, con reembolsos | Python, FastAPI, Mercado Pago |
 | [plano-mercadolibre-integracion](https://github.com/markbackend/plano-mercadolibre-integracion) | Stock y precios sincronizados con Mercado Libre, preguntas respondidas y aviso de ventas | Python, FastAPI, API de Mercado Libre |
-| [plano-google-calendar-sheets](https://github.com/markbackend/plano-google-calendar-sheets) | Turnos sincronizados con Google Calendar y planillas de Google Sheets que se llenan solas | Python, FastAPI, Google APIs |
+| [plano-facturacion-electronica-arca](https://github.com/markbackend/plano-facturacion-electronica-arca) | Facturación electrónica con ARCA (ex AFIP) desde un sistema propio: CAE para facturas y notas A, B y C, y PDF con QR | Python, FastAPI, web services de ARCA |
 | [plano-facturas-pdf-a-excel](https://github.com/markbackend/plano-facturas-pdf-a-excel) | Facturas AFIP en PDF a Excel, con control de CUIT y totales | Python, pdfplumber, Excel |
+| [plano-google-calendar-sheets](https://github.com/markbackend/plano-google-calendar-sheets) | Turnos sincronizados con Google Calendar y planillas de Google Sheets que se llenan solas | Python, FastAPI, Google APIs |
+| [plano-integraciones-webhooks](https://github.com/markbackend/plano-integraciones-webhooks) | Conecta tienda, pagos, formularios, CRM y planillas por webhooks, con reintentos y sin perder eventos; reemplaza Zapier o Make | Python, FastAPI, SQLite |
 | [plano-scraping-a-excel-word-pdf](https://github.com/markbackend/plano-scraping-a-excel-word-pdf) | Datos de una web a Excel, Word o PDF, respetando las reglas del sitio | Python, httpx, BeautifulSoup |
 | [plano-api-rest-node](https://github.com/markbackend/plano-api-rest-node) | Backend con usuarios, login y roles para una app o plataforma | Node.js, Express, SQLite |
+| [plano-monitoreo-iot-mqtt](https://github.com/markbackend/plano-monitoreo-iot-mqtt) | Panel de sensores por MQTT (nivel de tanques, temperatura, presión) con gráficos y alertas por Telegram, WhatsApp o email | Python, FastAPI, MQTT, ESP32 |
+| [plano-auditoria-seguridad-web](https://github.com/markbackend/plano-auditoria-seguridad-web) | Revisión de seguridad de un sitio o API con permiso del dueño, con informe de qué arreglar y cómo | Python, httpx, PHP |
 
 ### Cómo trabajo
 
